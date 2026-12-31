@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.darealist.freetv" name="DAREALIST ARCHIVE TV" version="1.4.1" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Free classic movies, cartoons and TV from the Internet Archive</summary>
+    <description lang="en_GB">Public domain items from archive.org, NASA videos and Blender open movies, plus links to public lists of free live channels. Not affiliated with or endorsed by any of them.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+  </extension>
+</addon>

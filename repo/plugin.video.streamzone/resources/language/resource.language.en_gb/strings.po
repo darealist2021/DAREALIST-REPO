@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30000"
+msgid "Accounts"
+msgstr ""
+
+msgctxt "#30001"
+msgid "M3U playlist link or file path"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Xtream server (http://host:port)"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Xtream username"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Xtream password"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Stalker portal URL"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Stalker MAC address (from your provider)"
+msgstr ""
+
+msgctxt "#30010"
+msgid "M3U playlist"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Xtream Codes"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Stalker portal"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Name (shown in the menu)"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Account 1"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Account 2"
+msgstr ""
+
+msgctxt "#30033"
+msgid "Account 3"
+msgstr ""
+
+msgctxt "#30034"
+msgid "Account 4"
+msgstr ""
+
+msgctxt "#30035"
+msgid "Account 5"
+msgstr ""

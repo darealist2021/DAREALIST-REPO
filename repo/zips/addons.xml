@@ -449,6 +449,33 @@
 				<screenshot />
 		</assets>
 	</extension>
+</addon><addon id="plugin.video.darealist.freetv" name="DAREALIST ARCHIVE TV" version="1.4.1" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Free classic movies, cartoons and TV from the Internet Archive</summary>
+    <description lang="en_GB">Public domain items from archive.org, NASA videos and Blender open movies, plus links to public lists of free live channels. Not affiliated with or endorsed by any of them.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+  </extension>
+</addon><addon id="plugin.video.sportacular" name="Sportacular TV" version="6.3.3" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">IPTV player for your own playlists</summary>
+    <description lang="en_GB">Xtream Codes, M3U and Stalker playlists. Live TV, Movies, Series, search, favorites, public lists of free channels and restore from the Android app.</description>
+    <platform>all</platform>
+    <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
+  </extension>
+</addon><addon id="plugin.video.streamzone" name="STREAM ZONE IPTV" version="1.5.3" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">IPTV player for your own M3U, Xtream Codes or Stalker service</summary>
+    <description lang="en_GB">Enter your own provider's details in the add-on settings or with your phone. Also links to public lists of free channels. No accounts are included.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon><fanart>resources/streamzone_fanart.jpg</fanart></assets>
+  </extension>
 </addon><addon id="repository.darealist" name="[COLOR gold]Darealist[/COLOR]" version="1.0" provider-name="blry">
     <extension point="xbmc.addon.repository" name="Example Repository">
         <dir>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.streamzone" name="STREAM ZONE IPTV" version="1.5.3" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">IPTV player for your own M3U, Xtream Codes or Stalker service</summary>
+    <description lang="en_GB">Enter your own provider's details in the add-on settings or with your phone. Also links to public lists of free channels. No accounts are included.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon><fanart>resources/streamzone_fanart.jpg</fanart></assets>
+  </extension>
+</addon>

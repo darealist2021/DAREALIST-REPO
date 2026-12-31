@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.sportacular" name="Sportacular TV" version="6.3.3" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">IPTV player for your own playlists</summary>
+    <description lang="en_GB">Xtream Codes, M3U and Stalker playlists. Live TV, Movies, Series, search, favorites, public lists of free channels and restore from the Android app.</description>
+    <platform>all</platform>
+    <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
+  </extension>
+</addon>

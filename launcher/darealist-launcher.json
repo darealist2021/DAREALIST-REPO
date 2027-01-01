@@ -1,11 +1,11 @@
 {
- "versionCode": 27,
- "versionName": "3.9",
+ "versionCode": 28,
+ "versionName": "4.0",
  "apk": "DAREALIST_Launcher.apk",
- "sha256": "1ea8000a5d75f7c82dd25c08a54f60f39d8206d038a923630b7ac19e070b8ea7",
+ "sha256": "ae59274808ba96b69214a06dae8605eeecdcf5a78dc7c79fabd5153cfd86771d",
  "notes": [
-  "Live TV is now called DAREALIST TV, with its own icon in your apps",
-  "Leaving Google TV Channels brings you back to this launcher",
-  "Keep holding OK on an app to move it to any row"
+  "Back up to my phone and Restore from my phone are now separate, with clear steps",
+  "A pop-up tells you when an update is available",
+  "DAREALIST TV has its own icon in your apps"
  ]
 }

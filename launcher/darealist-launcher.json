@@ -1,10 +1,10 @@
 {
- "versionCode": 24,
- "versionName": "3.6",
+ "versionCode": 25,
+ "versionName": "3.7",
  "apk": "DAREALIST_Launcher.apk",
- "sha256": "6fc1e69ffb807f20ebc4833db862ff17ad38d21953577a80ccd07bc37049dd7b",
+ "sha256": "cd5a3fc126f0b1744a99fbf76ac2127657b004d10c53c9092d6741ecd204abca",
  "notes": [
-  "Google TV Channels is now in your apps, first in its row",
+  "Leaving Google TV Channels now brings you back to this launcher",
   "Keep holding OK on an app to pick it up, then move it to any row with the arrows",
   "Move rows as far up or down as you like"
  ]

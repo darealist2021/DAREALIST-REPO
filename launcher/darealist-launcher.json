@@ -1,10 +1,10 @@
 {
- "versionCode": 21,
- "versionName": "3.3",
+ "versionCode": 22,
+ "versionName": "3.4",
  "apk": "DAREALIST_Launcher.apk",
- "sha256": "fae3d07cf2c0629be8d6a2d2f40d2218348ce9e3180c1061dc6fc65040d1c545",
+ "sha256": "6dd0ed3f02db4b0a14779158a761a002c7dc176593e9443b6cb7578112df6414",
  "notes": [
-  "Comes back by itself faster after an update",
-  "Move whole rows up and down, Favorites too"
+  "Move rows as far up or down as you like, or straight to the top or bottom",
+  "Comes back by itself faster after an update"
  ]
 }

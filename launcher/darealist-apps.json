@@ -1,0 +1,15 @@
+{
+ "message": "U MUST INSTALL AND USE YOUR OWN ROMS/GAMES",
+ "apps": [
+  {
+   "id": "retrobox",
+   "name": "Retro Box",
+   "url": "https://github.com/darealist2021/DAREALIST-REPO/releases/download/games/Retro_Box.apk"
+  },
+  {
+   "id": "retrovault",
+   "name": "Retro Vault",
+   "url": "https://github.com/darealist2021/DAREALIST-REPO/releases/download/games/Retro_Vault.apk"
+  }
+ ]
+}

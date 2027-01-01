@@ -1,0 +1,12 @@
+{
+ "versionCode": 16,
+ "versionName": "2.8",
+ "apk": "DAREALIST_Launcher.apk",
+ "sha256": "e4d5b76da91326a5ebde7b77c2d171453a89b14be59c1a02f4391814455982be",
+ "notes": [
+  "A rocket launch on brand new installs",
+  "Install Retro Box and Retro Vault right from the launcher",
+  "6 rows of apps on the screen at once",
+  "Hidden apps no longer show in All apps"
+ ]
+}

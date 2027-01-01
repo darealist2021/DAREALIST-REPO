@@ -1,11 +1,11 @@
 {
- "versionCode": 32,
- "versionName": "4.4",
- "apk": "DAREALIST_Launcher_4.4.apk",
- "sha256": "6225741dc00d4b25eee239063af2f7bd81aa2e30b0c35bcd2d8bff5067605d47",
+ "versionCode": 33,
+ "versionName": "4.5",
+ "apk": "DAREALIST_Launcher_4.5.apk",
+ "sha256": "770c183443398110d8d05d42a617dd3a7e7477b334221f450dd4d6dcfc521efb",
  "notes": [
-  "Tries harder to open after a restart",
-  "Tells you if your TV switched off the setting it needs",
+  "Pressing Home twice stays on this launcher",
+  "Hold Home on this launcher to open the TV's settings",
   "Online pictures are no longer saved on your TV"
  ]
 }

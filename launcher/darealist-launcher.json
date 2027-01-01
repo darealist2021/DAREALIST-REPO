@@ -1,11 +1,10 @@
 {
- "versionCode": 20,
- "versionName": "3.2",
+ "versionCode": 21,
+ "versionName": "3.3",
  "apk": "DAREALIST_Launcher.apk",
- "sha256": "287e21563ac3a72168ae0a25ba29a58a6793831a41519fdc47e8ea35c9e1dcf1",
+ "sha256": "fae3d07cf2c0629be8d6a2d2f40d2218348ce9e3180c1061dc6fc65040d1c545",
  "notes": [
-  "Move whole rows up and down, Favorites too",
-  "A Google TV Live tile, for Google's own live channels",
-  "Show the same app in more than one row"
+  "Comes back by itself faster after an update",
+  "Move whole rows up and down, Favorites too"
  ]
 }

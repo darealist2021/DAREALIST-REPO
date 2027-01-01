@@ -1,11 +1,9 @@
 {
- "versionCode": 30,
- "versionName": "4.2",
- "apk": "DAREALIST_Launcher_4.2.apk",
- "sha256": "c29b9517a523f20f9602c3a7bcbfb3105713674571025aee7a3fdc1bb175e562",
+ "versionCode": 31,
+ "versionName": "4.3",
+ "apk": "DAREALIST_Launcher_4.3.apk",
+ "sha256": "de7d728621fbfa3defa47636ab13bcff365f615beacdb1caa73b0e7f63b9968a",
  "notes": [
-  "The update message shows on the home screen and in Launcher settings",
-  "Opens by itself after the TV restarts, with or without internet",
-  "Back up to my phone and Restore from my phone are now separate"
+  "Same as 4.2, with a new version number to test the update message"
  ]
 }

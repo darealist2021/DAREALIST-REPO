@@ -1,8 +1,8 @@
 {
- "versionCode": 25,
- "versionName": "3.7",
+ "versionCode": 26,
+ "versionName": "3.8",
  "apk": "DAREALIST_Launcher.apk",
- "sha256": "cd5a3fc126f0b1744a99fbf76ac2127657b004d10c53c9092d6741ecd204abca",
+ "sha256": "497ea9bbffe9f757dfb4ffbe1a0d45b395011ac39c022e6867183bb8e008c13f",
  "notes": [
   "Leaving Google TV Channels now brings you back to this launcher",
   "Keep holding OK on an app to pick it up, then move it to any row with the arrows",

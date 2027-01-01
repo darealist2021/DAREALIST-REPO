@@ -1,11 +1,11 @@
 {
- "versionCode": 33,
- "versionName": "4.5",
- "apk": "DAREALIST_Launcher_4.5.apk",
- "sha256": "770c183443398110d8d05d42a617dd3a7e7477b334221f450dd4d6dcfc521efb",
+ "versionCode": 34,
+ "versionName": "4.6",
+ "apk": "DAREALIST_Launcher_4.6.apk",
+ "sha256": "101238d116ebacf3aec61e813ca345e76e8f86f8aff7ac30ecd7e97a8dab5294",
  "notes": [
+  "Asks after the first start if it should be your home screen, and helps you set it up",
   "Pressing Home twice stays on this launcher",
-  "Hold Home on this launcher to open the TV's settings",
   "Online pictures are no longer saved on your TV"
  ]
 }

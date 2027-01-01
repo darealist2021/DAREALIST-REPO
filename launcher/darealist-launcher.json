@@ -1,11 +1,11 @@
 {
- "versionCode": 17,
- "versionName": "2.9",
+ "versionCode": 18,
+ "versionName": "3.0",
  "apk": "DAREALIST_Launcher.apk",
- "sha256": "c90b320484319c830265131aa54e5f93b22a3075cec4cf58b20e9fb752b1c90b",
+ "sha256": "35b71cb63421a61f676495311d48e7a2641c23d5fdb4de1ed57fd58211fef123",
  "notes": [
-  "Backup and restore: save your whole setup to the TV or your phone",
-  "Undo the last restore",
-  "Share your setup without your playlists or logins"
+  "Show the same app in more than one row",
+  "Take an app out of one row without removing it from the others",
+  "Backup and restore for your whole setup"
  ]
 }

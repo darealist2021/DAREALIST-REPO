@@ -1,9 +1,11 @@
 {
- "versionCode": 31,
- "versionName": "4.3",
- "apk": "DAREALIST_Launcher_4.3.apk",
- "sha256": "de7d728621fbfa3defa47636ab13bcff365f615beacdb1caa73b0e7f63b9968a",
+ "versionCode": 32,
+ "versionName": "4.4",
+ "apk": "DAREALIST_Launcher_4.4.apk",
+ "sha256": "6225741dc00d4b25eee239063af2f7bd81aa2e30b0c35bcd2d8bff5067605d47",
  "notes": [
-  "Same as 4.2, with a new version number to test the update message"
+  "Tries harder to open after a restart",
+  "Tells you if your TV switched off the setting it needs",
+  "Online pictures are no longer saved on your TV"
  ]
 }

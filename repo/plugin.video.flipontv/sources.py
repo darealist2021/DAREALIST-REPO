@@ -261,6 +261,43 @@ class Store:
         self.held[k] = l
         return l
 
+    def own(self, x, fresh=False):
+        """A playlist of the person: an M3U link or file, or Xtream codes."""
+        k = x['k']
+        l = None if fresh or self.age(k) > FRESH else self.read(k)
+        if not l:
+            try:
+                if x.get('host'):
+                    q = x['host'] + '/player_api.php?' + urllib.parse.urlencode({'username': x['user'], 'password': x['pass']}) + '&action='
+                    g = {str(c.get('category_id')): c.get('category_name') or '' for c in json.loads(get(q + 'get_live_categories').decode('utf-8', 'replace')) or []}
+                    l = [{'i': str(c['stream_id']), 'n': (c.get('name') or 'Channel').strip(), 'u': '%s/live/%s/%s/%s.ts' % (x['host'], urllib.parse.quote(x['user']), urllib.parse.quote(x['pass']), c['stream_id']),
+                          'g': g.get(str(c.get('category_id')), ''), 'l': c.get('stream_icon') or ''} for c in json.loads(get(q + 'get_live_streams').decode('utf-8', 'replace'))]
+                else:
+                    if re.match(r'(?i)https?://', x['u']):
+                        t = get(x['u'])
+                    else:
+                        import xbmcvfs
+                        f = xbmcvfs.File(x['u'])
+                        t = bytes(f.readBytes())
+                        f.close()
+                    l, seen = m3u(t.decode('utf-8', 'replace')), {}
+                    for c in l:
+                        i = c.get('t') or bare(c['n']) or 'x'
+                        seen[i] = seen.get(i, 0) + 1
+                        c['i'] = i if seen[i] == 1 else '%s~%d' % (i, seen[i])
+                        c['raw'] = not re.search(r'(?i)m3u8', c['u'])
+                if not l:
+                    raise OSError('empty')
+                self.write(k, l)
+            except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+                self.log('own list: %s' % type(e).__name__)
+                l = self.read(k)
+                if not l:
+                    raise Say('%s did not load. Check the address and the login.' % x['n'])
+        for c in l:
+            c['s'] = k
+        return l
+
     def borrow(self, l, got):
         """Services without a guide use the guide of the same channel on another service."""
         now, has = time.time(), {}

@@ -263,6 +263,10 @@ def main():
             show([c for l in everything() for c in l if kind(c) == ARG['k']])
         elif a == 'settings':
             ADDON.openSettings()
+        elif a is None and ADDON.getSetting('screen') != 'false' and xbmc.getCondVisibility('Window.IsVisible(videos) | Window.IsVisible(programs) | Window.IsVisible(addonbrowser)'):
+            # opens the screen that looks like the app. Widgets and other add-ons still get the list
+            xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
+            xbmc.executebuiltin('RunScript(%s)' % os.path.join(xbmcvfs.translatePath(ADDON.getAddonInfo('path')), 'app.py'))
         else:
             {'kinds': kinds, 'search': search, 'day': day, 'play': play, 'fav': fav, 'favs': favs, 'again': again}.get(a, root)()
     except Say as e:

@@ -10,6 +10,7 @@
           </options></constraints>
           <control type="list" format="string"><heading>32002</heading></control>
         </setting>
+        <setting id="screen" type="boolean" label="32006" help="32007"><level>0</level><default>true</default><control type="toggle"/></setting>
         <setting id="adaptive" type="boolean" label="32004" help="32005"><level>0</level><default>false</default><control type="toggle"/></setting>
       </group>
     </category>

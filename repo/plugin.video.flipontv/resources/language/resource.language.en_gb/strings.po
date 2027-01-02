@@ -62,3 +62,11 @@ msgstr ""
 msgctxt "#32019"
 msgid "Brazil"
 msgstr ""
+
+msgctxt "#32006"
+msgid "Open with the guide, like the app"
+msgstr ""
+
+msgctxt "#32007"
+msgid "Turn off to open with a plain list."
+msgstr ""

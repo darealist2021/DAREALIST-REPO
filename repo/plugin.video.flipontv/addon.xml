@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.flipontv" name="FLIPON TV" version="1.0.0" provider-name="DAREALIST">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Free live TV channels in one place, with what is on now and next</summary>
+    <description lang="en_GB">Free live channels from Pluto TV, Samsung TV Plus, Plex, Tubi, Roku Channel, Local Now, LG, Vizio, Xumo, TCL, Hisense, Fire TV, STIRR and local stations, sorted by service and by category, with a program guide. Not made or endorsed by any of these services. Channels can come and go, and some only play in the United States.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+    <news>1.0.0 First version</news>
+  </extension>
+</addon>

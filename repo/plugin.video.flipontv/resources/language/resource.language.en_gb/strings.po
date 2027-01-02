@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#32001"
+msgid "General"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Country"
+msgstr ""
+
+msgctxt "#32003"
+msgid "The free services have different channels in each country, and mostly play only in that country."
+msgstr ""
+
+msgctxt "#32004"
+msgid "Use InputStream Adaptive"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Try this if channels stop or stutter. Needs the InputStream Adaptive add-on."
+msgstr ""
+
+msgctxt "#32010"
+msgid "United States"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Canada"
+msgstr ""
+
+msgctxt "#32012"
+msgid "United Kingdom"
+msgstr ""
+
+msgctxt "#32013"
+msgid "Australia"
+msgstr ""
+
+msgctxt "#32014"
+msgid "Germany"
+msgstr ""
+
+msgctxt "#32015"
+msgid "France"
+msgstr ""
+
+msgctxt "#32016"
+msgid "Spain"
+msgstr ""
+
+msgctxt "#32017"
+msgid "Italy"
+msgstr ""
+
+msgctxt "#32018"
+msgid "Mexico"
+msgstr ""
+
+msgctxt "#32019"
+msgid "Brazil"
+msgstr ""

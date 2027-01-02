@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="plugin.video.flipontv" name="FLIPON TV" version="1.0.0" provider-name="DAREALIST">
+<addon id="plugin.video.flipontv" name="FLIPON TV" version="1.0.1" provider-name="DAREALIST">
   <requires><import addon="xbmc.python" version="3.0.0"/></requires>
   <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
   <extension point="xbmc.addon.metadata">
@@ -8,6 +8,6 @@
     <platform>all</platform>
     <license>MIT</license>
     <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
-    <news>1.0.0 First version</news>
+    <news>1.0.1 New bright icon</news>
   </extension>
 </addon>
